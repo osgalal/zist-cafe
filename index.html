@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zist Cafe — Moshir St, Cairo</title>
+<meta name="description" content="Zist Cafe. Moshir St, Cairo, 11411. +201551007923">
+<meta name="theme-color" content="#F7F0E4">
+<meta property="og:title" content="Zist Cafe">
+<meta property="og:description" content="Moshir St, Cairo, 11411 — +201551007923">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23A2532F'/%3E%3Cpath d='M18 26h22v10a9 9 0 0 1-9 9h-4a9 9 0 0 1-9-9V26Z' fill='none' stroke='%23F7F0E4' stroke-width='3'/%3E%3Cpath d='M40 29h3a5 5 0 0 1 0 10h-3' fill='none' stroke='%23F7F0E4' stroke-width='3'/%3E%3Cpath d='M24 18c0 2-2 2-2 4M31 18c0 2-2 2-2 4' fill='none' stroke='%23F7F0E4' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --cream:#F7F0E4;
+    --card:#FFFCF6;
+    --ink:#2C2118;
+    --muted:#7C6A5A;
+    --accent:#A2532F;
+    --accent-dark:#8A4425;
+    --line:rgba(44,33,24,.12);
+    --serif:ui-serif,"Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Times New Roman",serif;
+    --sans:ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    min-height:100vh;
+    min-height:100svh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:clamp(24px,7vw,64px) clamp(18px,5vw,32px);
+    background:
+      radial-gradient(120% 80% at 50% -10%, #FDF7EC 0%, rgba(253,247,236,0) 60%),
+      radial-gradient(90% 60% at 90% 110%, rgba(162,83,47,.10) 0%, rgba(162,83,47,0) 60%),
+      var(--cream);
+    color:var(--ink);
+    font-family:var(--sans);
+    line-height:1.5;
+  }
+  main{
+    width:100%;
+    max-width:520px;
+    text-align:center;
+  }
+  .mark{
+    width:56px;
+    height:56px;
+    margin:0 auto 22px;
+    display:block;
+    color:var(--accent);
+  }
+  .eyebrow{
+    margin:0 0 10px;
+    font-size:.7rem;
+    letter-spacing:.34em;
+    text-transform:uppercase;
+    color:var(--accent);
+    font-weight:600;
+  }
+  h1{
+    margin:0;
+    font-family:var(--serif);
+    font-weight:500;
+    font-size:clamp(2.6rem,11.5vw,4.25rem);
+    line-height:1.02;
+    letter-spacing:-.015em;
+    text-wrap:balance;
+  }
+  .rule{
+    width:52px;
+    height:1px;
+    margin:26px auto 30px;
+    background:var(--line);
+    border:0;
+  }
+  .card{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:18px;
+    padding:clamp(20px,5.5vw,28px);
+    box-shadow:0 1px 2px rgba(44,33,24,.04), 0 14px 34px -18px rgba(44,33,24,.22);
+  }
+  .label{
+    display:block;
+    font-size:.68rem;
+    letter-spacing:.22em;
+    text-transform:uppercase;
+    color:var(--muted);
+    font-weight:600;
+    margin-bottom:8px;
+  }
+  .address{
+    margin:0;
+    font-family:var(--serif);
+    font-size:1.15rem;
+    line-height:1.45;
+  }
+  .divider{
+    height:1px;
+    background:var(--line);
+    border:0;
+    margin:22px 0;
+  }
+  .phone{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:.55em;
+    min-height:56px;
+    padding:14px 18px;
+    background:var(--accent);
+    color:#FFF8EE;
+    border-radius:12px;
+    text-decoration:none;
+    font-size:1.08rem;
+    font-weight:600;
+    letter-spacing:.03em;
+    transition:background-color .18s ease;
+    -webkit-tap-highlight-color:transparent;
+  }
+  .phone:hover{background:var(--accent-dark)}
+  .phone:active{background:var(--accent-dark)}
+  .phone svg{width:18px;height:18px;flex:none;opacity:.9}
+  :focus-visible{
+    outline:2px solid var(--accent);
+    outline-offset:3px;
+    border-radius:6px;
+  }
+  .phone:focus-visible{outline-color:var(--ink);outline-offset:4px}
+  footer{
+    margin-top:26px;
+    font-size:.72rem;
+    letter-spacing:.18em;
+    text-transform:uppercase;
+    color:var(--muted);
+  }
+  @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+  <svg class="mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+    <path d="M14 22h26v13a11 11 0 0 1-11 11h-4a11 11 0 0 1-11-11V22Z" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round"/>
+    <path d="M40 26h4.5a6.5 6.5 0 0 1 0 13H40" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M21 13c0 3-3 3-3 6M30 13c0 3-3 3-3 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+  </svg>
+
+  <p class="eyebrow">Cafe</p>
+  <h1>Zist Cafe</h1>
+  <hr class="rule">
+
+  <section class="card" aria-label="Address and phone">
+    <span class="label">Address</span>
+    <p class="address">Moshir St, Cairo, 11411</p>
+    <hr class="divider">
+    <span class="label">Phone</span>
+    <a class="phone" href="tel:+201551007923">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M6.5 3.5h3l1.5 4-2 1.5a12 12 0 0 0 6 6l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.5 5.7 2 2 0 0 1 6.5 3.5Z"/>
+      </svg>
+      <span>+201551007923</span>
+    </a>
+  </section>
+
+  <footer>Zist Cafe</footer>
+</main>
+</body>
+</html>
